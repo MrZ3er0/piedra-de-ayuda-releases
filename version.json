@@ -1,13 +1,19 @@
 {
- "codigo": 10200,
- "version": "1.2",
- "archivo": "PiedraDeAyuda-1.2.apk",
- "tamano": 4605435,
- "sha256": "dec7332762848d8ac8a5ae63e91af64e56ab8b5a58c2b3cfe4cbd27908380fbf",
+ "codigo": 10300,
+ "version": "1.3",
+ "archivo": "PiedraDeAyuda-1.3.apk",
+ "tamano": 4654601,
+ "sha256": "a5ff60917a621d09f15f620769970b76b71fbd46a625ba56244fd5f28ae20645",
  "novedades": [
-  "El botón Vender ya no tiene una raya encima.",
-  "En la ficha de un artículo con tallas, toca la talla que vas a vender.",
-  "Si todavía no puedes vender, la ficha te dice por qué.",
-  "El precio de los artículos con tallas ya no sale cortado."
+  "Todas las tarjetas se abren en el centro de la pantalla.",
+  "Botón Donar en la tarjeta del creador, para quien quiera apoyar la aplicación.",
+  "Desliza hacia abajo en Inicio y en las listas para actualizar. Sale un resumen de lo nuevo por secciones y avisa si hay otra versión.",
+  "Las rebajas por cantidad se cambian desde Cambiar precios, y el historial dice cuánto eran y cuánto son.",
+  "Al cambiar de cuenta se empieza siempre en Inicio, sin nada de la cuenta anterior.",
+  "La lista para reponer se pide a los moderadores dentro de la aplicación. Ellos deciden cantidad, precio, de dónde sale y a qué tienda va.",
+  "El botón de deslizar para cobrar es translúcido y se llena al arrastrarlo.",
+  "No se puede vender más de lo que hay.",
+  "La rebaja por cantidad es opcional y se apaga con un interruptor.",
+  "Al tocar una talla en el cobro se abre esa talla."
  ]
 }
