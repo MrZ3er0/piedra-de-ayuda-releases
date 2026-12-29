@@ -1,0 +1,13 @@
+{
+ "codigo": 10200,
+ "version": "1.2",
+ "archivo": "PiedraDeAyuda-1.2.apk",
+ "tamano": 4605435,
+ "sha256": "dec7332762848d8ac8a5ae63e91af64e56ab8b5a58c2b3cfe4cbd27908380fbf",
+ "novedades": [
+  "El botón Vender ya no tiene una raya encima.",
+  "En la ficha de un artículo con tallas, toca la talla que vas a vender.",
+  "Si todavía no puedes vender, la ficha te dice por qué.",
+  "El precio de los artículos con tallas ya no sale cortado."
+ ]
+}
