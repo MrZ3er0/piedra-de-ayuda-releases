@@ -1,19 +1,18 @@
 {
- "codigo": 10300,
- "version": "1.3",
- "archivo": "PiedraDeAyuda-1.3.apk",
- "tamano": 4654601,
- "sha256": "a5ff60917a621d09f15f620769970b76b71fbd46a625ba56244fd5f28ae20645",
+ "codigo": 10400,
+ "version": "1.4",
+ "archivo": "PiedraDeAyuda-1.4.apk",
+ "tamano": 4703738,
+ "sha256": "ea911c5419671d07d2d6d358376f46730cc25744023778b9a6a030f572d352b5",
  "novedades": [
-  "Todas las tarjetas se abren en el centro de la pantalla.",
-  "Botón Donar en la tarjeta del creador, para quien quiera apoyar la aplicación.",
-  "Desliza hacia abajo en Inicio y en las listas para actualizar. Sale un resumen de lo nuevo por secciones y avisa si hay otra versión.",
-  "Las rebajas por cantidad se cambian desde Cambiar precios, y el historial dice cuánto eran y cuánto son.",
-  "Al cambiar de cuenta se empieza siempre en Inicio, sin nada de la cuenta anterior.",
-  "La lista para reponer se pide a los moderadores dentro de la aplicación. Ellos deciden cantidad, precio, de dónde sale y a qué tienda va.",
-  "El botón de deslizar para cobrar es translúcido y se llena al arrastrarlo.",
-  "No se puede vender más de lo que hay.",
-  "La rebaja por cantidad es opcional y se apaga con un interruptor.",
-  "Al tocar una talla en el cobro se abre esa talla."
+  "El código de acceso trae el puesto y la tienda. El trabajador lo escribe o escanea su QR, y no elige nada.",
+  "Para preparar un teléfono como desarrollador hace falta su llave, que también sirve si olvida el PIN.",
+  "Las cuentas de prueba que mandan en toda la empresa se cierran al crear la primera tienda o persona real.",
+  "Importar artículos de un Excel, un CSV o un archivo de My Business Plus, viendo antes qué va a cambiar. Está en Más y en Inventario.",
+  "Informar de un error al desarrollador, con captura.",
+  "Modo oscuro solo de noche.",
+  "El usuario de cada trabajador sale solo: nombre.apellido.",
+  "El desarrollador ve el inventario de cada tienda y el total, sin poder editarlo.",
+  "El inventario se puede mirar tienda por tienda, también desde la ficha de la tienda."
  ]
 }
