@@ -1,12 +1,17 @@
 {
- "codigo": 10500,
- "version": "1.5",
- "archivo": "PiedraDeAyuda-1.5.apk",
- "tamano": 4703742,
- "sha256": "7b7b1b99af4365c0127f199a21e8ba79996a8d2bf07c961fd7cbbdb5dd9e2705",
+ "codigo": 10600,
+ "version": "1.6",
+ "archivo": "PiedraDeAyuda-1.6.apk",
+ "tamano": 4778393,
+ "sha256": "abecb20f10aeeacf98c5a565fd723c4e30fd68edc0b9dd6e70bbb67ee6edab35",
  "novedades": [
-  "La aplicación empieza de cero: se quitaron las tiendas, las cuentas y los artículos de prueba.",
-  "Al importar o crear un artículo, su icono y su categoría salen del nombre. Se pueden cambiar.",
-  "Los artículos ya importados con el icono equivocado se corrigen solos."
+  "La hora ya coincide con la de tu teléfono, aunque lo hayas adelantado a mano. Si tu teléfono tiene la hora mal, te avisa.",
+  "Los teléfonos se sincronizan entre sí por GitHub, con todos los datos cifrados.",
+  "Cada trabajador entra en su propio teléfono con un QR o un mensaje de WhatsApp.",
+  "Sin conexión se sigue trabajando, y lo hecho se envía solo al volver.",
+  "Si quitas un acceso, la aplicación se cierra en el teléfono de esa persona.",
+  "El desarrollador ve la versión de cada teléfono.",
+  "Opción para gastar menos datos móviles.",
+  "Los cumpleaños salen solos del carné: se ven en el calendario y la aplicación felicita ese día."
  ]
 }
