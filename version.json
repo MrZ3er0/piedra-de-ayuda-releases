@@ -1,18 +1,12 @@
 {
- "codigo": 10400,
- "version": "1.4",
- "archivo": "PiedraDeAyuda-1.4.apk",
- "tamano": 4703738,
- "sha256": "ea911c5419671d07d2d6d358376f46730cc25744023778b9a6a030f572d352b5",
+ "codigo": 10500,
+ "version": "1.5",
+ "archivo": "PiedraDeAyuda-1.5.apk",
+ "tamano": 4703742,
+ "sha256": "7b7b1b99af4365c0127f199a21e8ba79996a8d2bf07c961fd7cbbdb5dd9e2705",
  "novedades": [
-  "El código de acceso trae el puesto y la tienda. El trabajador lo escribe o escanea su QR, y no elige nada.",
-  "Para preparar un teléfono como desarrollador hace falta su llave, que también sirve si olvida el PIN.",
-  "Las cuentas de prueba que mandan en toda la empresa se cierran al crear la primera tienda o persona real.",
-  "Importar artículos de un Excel, un CSV o un archivo de My Business Plus, viendo antes qué va a cambiar. Está en Más y en Inventario.",
-  "Informar de un error al desarrollador, con captura.",
-  "Modo oscuro solo de noche.",
-  "El usuario de cada trabajador sale solo: nombre.apellido.",
-  "El desarrollador ve el inventario de cada tienda y el total, sin poder editarlo.",
-  "El inventario se puede mirar tienda por tienda, también desde la ficha de la tienda."
+  "La aplicación empieza de cero: se quitaron las tiendas, las cuentas y los artículos de prueba.",
+  "Al importar o crear un artículo, su icono y su categoría salen del nombre. Se pueden cambiar.",
+  "Los artículos ya importados con el icono equivocado se corrigen solos."
  ]
 }
