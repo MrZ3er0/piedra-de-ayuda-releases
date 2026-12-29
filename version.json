@@ -1,11 +1,16 @@
 {
- "codigo": 10702,
- "version": "1.7.2",
- "archivo": "PiedraDeAyuda-1.7.2.apk",
- "tamano": 4811370,
- "sha256": "f8e2946f676537226ff946ef60f17f97f324d0e9fb576da39c96fc1eecfce462",
+ "codigo": 10800,
+ "version": "1.8",
+ "archivo": "PiedraDeAyuda-1.8.apk",
+ "tamano": 4844232,
+ "sha256": "c15b9dbd02396ae9df29898dce7521314e695c5adcc829dd587d395d1ba2bfa4",
  "novedades": [
-  "El desarrollador puede consultar y copiar sus llaves desde su teléfono.",
-  "La pantalla de repositorios muestra completo el nombre de cada uno."
+  "En tu perfil eliges con qué envías los mensajes: WhatsApp, WhatsApp Business, SMS o preguntar cada vez.",
+  "También eliges con qué línea llamas, la 1 o la 2, y puedes guardar los dos números.",
+  "El código de acceso de un trabajador se puede copiar con un botón.",
+  "Notificaciones por tienda: lo nuevo de cada una, seguido por hora y con filtro por persona.",
+  "Avisos en el teléfono con la aplicación cerrada, uno por tienda. Cada uno elige lo que le avisa.",
+  "Cada trabajador marca el inicio de su turno y dice a qué hora llegó.",
+  "Queda anotado cuando se quita un artículo de una venta sin cobrar."
  ]
 }
