@@ -1,17 +1,11 @@
 {
- "codigo": 10700,
- "version": "1.7",
- "archivo": "PiedraDeAyuda-1.7.apk",
- "tamano": 4811326,
- "sha256": "d171f078931034c71e94c74641da0f8310a5816585b6cdac68d5072750ef987e",
+ "codigo": 10702,
+ "version": "1.7.2",
+ "archivo": "PiedraDeAyuda-1.7.2.apk",
+ "tamano": 4811370,
+ "sha256": "f8e2946f676537226ff946ef60f17f97f324d0e9fb576da39c96fc1eecfce462",
  "novedades": [
-  "El horario de cada tienda se ve en 12 horas, como 9:00 a.m. a 4:30 p.m., y se pone con botones.",
-  "Todas las horas de la aplicación, el Excel y el PDF salen en 12 horas, como 2:15 p.m.",
-  "Cada tienda guarda sus datos aparte y cifrados con su propia clave: una tienda no recibe las ventas ni los trabajadores de otra.",
-  "Las tiendas nuevas quedan en preparación hasta que se autorizan. Mientras tanto se carga su inventario y se añade a su gente.",
-  "El moderador jefe y los propietarios eligen, en la ficha de cada moderador, si puede crear tiendas.",
-  "Propietarios y moderadores ven en Inicio de cuándo son los datos.",
-  "El ranking suma lo de todas las tiendas.",
-  "Si alguien cambia de tienda, su teléfono de antes se cierra y entra en la nueva con otro código."
+  "El desarrollador puede consultar y copiar sus llaves desde su teléfono.",
+  "La pantalla de repositorios muestra completo el nombre de cada uno."
  ]
 }
