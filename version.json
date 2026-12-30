@@ -1,11 +1,19 @@
 {
- "codigo": 10902,
- "version": "1.9.2",
- "archivo": "PiedraDeAyuda-1.9.2.apk",
- "tamano": 5062699,
- "sha256": "01d8ec379c8e83882d3895b5f8f269c449ae2f76b35457a5bb36243ce57c668b",
+ "codigo": 20000,
+ "version": "2.0",
+ "archivo": "PiedraDeAyuda-2.0.apk",
+ "tamano": 5112213,
+ "sha256": "5bfa6ef47abc39aa131ebf6b710df9bb32c0bdef88877287cb730b33594de3d5",
  "novedades": [
-  "El botón grande de Inicio cambia con la hora. Administrador: iniciar el día, recibir la mercancía que llega y cerrar la caja. Moderadores: ver qué tiendas abrieron, responder solicitudes y ver las cajas. Quien vende: empezar su turno, vender y contar la caja.",
-  "Los importes grandes ya no se cortan en el resumen de Ventas."
+  "Enviar el día sin internet: la tienda manda un archivo protegido por WhatsApp o memoria.",
+  "La dirección abre ese archivo, ve qué cambia y acepta. Nada se cuenta dos veces.",
+  "Recargo por transferencia y rebaja por efectivo en cada artículo, ya calculados al cobrar.",
+  "El cierre enseña qué artículos deben quedar y separa tu propina, que solo ves tú.",
+  "El administrador puede cambiar los salarios de su equipo. Empiezan el lunes.",
+  "Resumen del día de una tienda o de todas, en PDF y Excel.",
+  "Fiado, preparado y apagado hasta que haga falta.",
+  "Al dar de baja se puede escribir otro motivo.",
+  "El desarrollador ve quién ya no está, por qué y lo último que hizo.",
+  "Huevos: 24 por fili y 12 filis por caja."
  ]
 }
