@@ -1,24 +1,11 @@
 {
- "codigo": 10901,
- "version": "1.9.1",
- "archivo": "PiedraDeAyuda-1.9.1.apk",
- "tamano": 5046321,
- "sha256": "10d168234d64910229df72ecd9e1d5718f4228d7acc12f9229da043f04177e0d",
+ "codigo": 10902,
+ "version": "1.9.2",
+ "archivo": "PiedraDeAyuda-1.9.2.apk",
+ "tamano": 5062699,
+ "sha256": "01d8ec379c8e83882d3895b5f8f269c449ae2f76b35457a5bb36243ce57c668b",
  "novedades": [
-  "Cada persona ordena su pantalla de Inicio: elige sus atajos, mueve o quita secciones y, si se arrepiente, «Restablecer todo». Está en Ajustes y al final de Inicio.",
-  "Al apagar una función ya no queda un hueco: entra otra que sirva a ese puesto.",
-  "Lo pendiente sale por urgencia: primero lo que detiene a una tienda, después lo de hoy. Se ven tres y «Ver todo».",
-  "El administrador puede cerrar la tienda aunque quien vendía no pueda, también la de un día anterior, y quitar a quien vende. Siempre con motivo y con aviso a la dirección.",
-  "Si entran ventas guardadas sin internet después de cerrar, se avisa al administrador para que revise la caja.",
-  "Al cerrar, la aplicación recuerda que la caja y el almacén son responsabilidad del administrador.",
-  "Administrador suplente: un trabajador hace de administrador por un día, si un moderador lo aprueba. Si nadie responde en 10 minutos, se le puede pedir al desarrollador.",
-  "Turnos de 1 sí y 1 no, 2 y 2, o 3 y 3. A quien no le toca, le sale «Hoy es tu día libre» y puede responder a un aviso o una tarea que ese día no trabaja.",
-  "Moderadores: «Mis tiendas» salen primero y debajo las demás. «Trabajan ahora» enseña solo a quien está en turno.",
-  "Moderadores: «Nuevo artículo» está solo, arriba del inventario, y al crearlo se escribe cuántos hay.",
-  "Propietario: cómo va la empresa hoy en una frase; al tocarla, tienda por tienda.",
-  "Olvidar el PIN: lo restablece solo el desarrollador. El propietario y el moderador jefe se lo piden desde la ficha.",
-  "Diez iconos nuevos, como laptop, tableta, refrigerador y lavadora.",
-  "Los números largos llevan coma, como 1,000 o 1,250.50, y ya no se parten.",
-  "Para el desarrollador: «Qué se usa», con lo que más abre cada puesto y lo que nadie abre."
+  "El botón grande de Inicio cambia con la hora. Administrador: iniciar el día, recibir la mercancía que llega y cerrar la caja. Moderadores: ver qué tiendas abrieron, responder solicitudes y ver las cajas. Quien vende: empezar su turno, vender y contar la caja.",
+  "Los importes grandes ya no se cortan en el resumen de Ventas."
  ]
 }
