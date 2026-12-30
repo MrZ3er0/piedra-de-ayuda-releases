@@ -1,16 +1,25 @@
 {
- "codigo": 10800,
- "version": "1.8",
- "archivo": "PiedraDeAyuda-1.8.apk",
- "tamano": 4844232,
- "sha256": "c15b9dbd02396ae9df29898dce7521314e695c5adcc829dd587d395d1ba2bfa4",
+ "codigo": 10900,
+ "version": "1.9",
+ "archivo": "PiedraDeAyuda-1.9.apk",
+ "tamano": 4976997,
+ "sha256": "91673704c7bc053a61015c2473e3fa9fe1c5e784bd28b0eb894d92d3bb904f4b",
  "novedades": [
-  "En tu perfil eliges con qué envías los mensajes: WhatsApp, WhatsApp Business, SMS o preguntar cada vez.",
-  "También eliges con qué línea llamas, la 1 o la 2, y puedes guardar los dos números.",
-  "El código de acceso de un trabajador se puede copiar con un botón.",
-  "Notificaciones por tienda: lo nuevo de cada una, seguido por hora y con filtro por persona.",
-  "Avisos en el teléfono con la aplicación cerrada, uno por tienda. Cada uno elige lo que le avisa.",
-  "Cada trabajador marca el inicio de su turno y dice a qué hora llegó.",
-  "Queda anotado cuando se quita un artículo de una venta sin cobrar."
+  "Cada puesto tiene su propia pantalla de inicio y sus propias pestañas.",
+  "Desarrollador: cómo está la aplicación en cada tienda, teléfonos, errores, repositorios y accesos. Ya no salen las ventas ni el inventario.",
+  "Propietario: lo vendido en la empresa, la tienda y la persona que más venden, el dinero y la mercancía que se movió. Al tocar una tienda o una persona se ven sus días. La mercancía es solo para mirar.",
+  "Moderadores: lo que espera respuesta, cómo van las tiendas, lo que se acaba y quién trabaja.",
+  "Administrador: su tienda según el momento del día: iniciar el turno, quién vende o cerrar la caja.",
+  "Trabajador: si hoy vende, tiene la venta y la caja. Si no vende, ve su semana, su salario y sus ventas de otros días.",
+  "Semáforo de tiendas: verde, amarillo o rojo, con el motivo. Al tocar un color salen solo esas.",
+  "Cambiar quién vende a mitad del día: la otra persona lo acepta o lo declina en su teléfono. Hasta que acepte, sigue quien estaba.",
+  "Permiso a distancia: el administrador crea un código de 4 números que vale 10 minutos y una sola vez, sin internet y sin decir su PIN.",
+  "Buscar: artículos, ventas, personas y tiendas desde la lupa de Inicio.",
+  "Tareas de abrir y cerrar la tienda, con quién las hizo y a qué hora. El administrador cambia la lista.",
+  "Mis récords: tu mejor día, tu mejor mes y tu venta más grande.",
+  "Avisos a varias tiendas a la vez, con quién lo leyó y un botón para recordarlo. Los importantes salen hasta tocar «Entendido».",
+  "Los colores del fondo cambian con la hora, y la cabecera saluda en las fechas especiales y en el aniversario de cada tienda.",
+  "Funciones: el desarrollador enciende o apaga 23 funciones, como escanear, el ranking o los faltantes, para todos o para cada puesto.",
+  "Para el desarrollador: los errores iguales salen juntos, avisa si una tienda lleva horas callada y se puede pedir a un teléfono que actualice."
  ]
 }
